@@ -17,7 +17,7 @@
 - **Site analysis**: crawls your site, builds your business profile and spots SEO opportunities.
 - **Keyword strategy**: finds the keywords you can win and plans the content to cover them.
 - **Article generation**: writes articles grounded in your business, checked by a quality gate.
-- **Publishing**: schedules and publishes to your CMS (Shopify, WordPress, Webflow, webhook…).
+- **Publishing**: schedules and publishes to your CMS (WordPress, Shopify, Webflow, Wix, Framer, Directus or a custom webhook).
 - **Tracking**: follows performance through Google Search Console and AI visibility.
 
 ## Open source
